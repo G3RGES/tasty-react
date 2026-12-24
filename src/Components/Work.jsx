@@ -36,8 +36,8 @@ const Work = () => {
       </div>
 
       <div className="work-section-bottom">
-        {workInfoData.map(({ image, title, text }, idx) => (
-          <div className="work-section-info" key={idx}>
+        {workInfoData.map(({ image, title, text }) => (
+          <div className="work-section-info" key={title}>
             <div className="info-boxes-img-container">
               <img src={image} alt="info_img" />
             </div>

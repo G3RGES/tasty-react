@@ -75,8 +75,8 @@ const Navbar = () => {
           onKeyDown={() => setOpenMenu(false)}
         >
           <List>
-            {menuOptions.map((item, idx) => (
-              <ListItem key={idx} disablePadding>
+            {menuOptions.map((item) => (
+              <ListItem key={item.text} disablePadding>
                 <ListItemButton>
                   <ListItemIcon>{item.icon}</ListItemIcon>
                   <ListItemText primary={item.text} />
